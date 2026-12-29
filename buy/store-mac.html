@@ -4641,7 +4641,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                   <p class="font-size-huge m-font-size-huge font-weight-bold text-uppercase text-primary plan-name">{{item.name}}</p>
                   <p v-html="item.proDetail"></p>
                   <div class="price-area">
-                  <del>{{newGroupBuy.symbol}}{{item.del}}</del>
+                  
                   <div class="font-size-extra mb-1"> <span class="display-4 font-weight-bold price">{{newGroupBuy.symbol}}{{item.price}}</span> <span>{{item.unit}}</span> <!--<span class="font-size-large"> (HT)</span>--></div>
                   </div>
                   <p v-html="item.mes" class="font-size-small mb-1" style="color: #FF0004"></p>
@@ -4659,10 +4659,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                       </div>
                       </div>
                   </div>
-                  <div class="py-3 text-center"> <a :href="https://recoverit.wondershare.com.br/buy/item.buyUrl" target="_blank" class="btn-buy btn-buy-md-small btn-buy-lg btn btn-lg btn-action" > <span>Compre Agora</span> </a> </div>
-                  <div :id="'smart-button-'+ (index + 1)" class="paypal-smart-button"
-                        :buy-url="item.buyUrl">
-                      </div>
+                  <div class="py-3 text-center"> <a href="https://download-pt.wondershare.com/recoverit_full4148.dmg" target="_blank" class="btn-buy btn-buy-md-small btn-buy-lg btn btn-lg btn-action"> <span>Baixar Teste Grátis</span> </a> </div>
                   <div class="font-size-small text-left pt-3">
                     <div class="py-2 d-flex">
                       <div class="flex-shrink-0 pr-2 pt-2"> <i class="wsc-icon wsc-icon-sm wsc-icon-thick text-action" data-icon="symbol-checkmark"></i> </div>
@@ -5506,8 +5503,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Renova-se automaticamente. Pode <a class='text-decoration-underline' href='https://support.wondershare.com/br/cancelsubscription' target='_blank'>cancelar<a/> a renovação automática a qualquer momento.",
             unit: '/Mês',
-            price: '45,99',
-            del: '89,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=EUR&language=pt_br&sku_id=24229013&ver=v5&verify=96072E1AB2A46590D1A0DDE362C1FD7B'
           },
           {
@@ -5517,8 +5514,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Renova-se automaticamente. Pode <a class='text-decoration-underline' href='https://support.wondershare.com/br/cancelsubscription' target='_blank'>cancelar<a/> a renovação automática a qualquer momento.",
             unit: '/Ano',
-            price: '89,99',
-            del: '179,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=EUR&language=pt_br&sku_id=24229015&ver=v5&verify=656D3A847891A229D58D89CFC1976AA7'
           },
           {
@@ -5528,8 +5525,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Renova-se automaticamente.",
             unit: '/Perpétua',
-            price: '149,99',
-            del: '299,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=EUR&language=pt_br&sku_id=24229016&ver=v5&verify=0F2315D30F112760A84EFB58C63F431F'
           }
         ],
@@ -5541,8 +5538,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Renova-se automaticamente. Pode <a class='text-decoration-underline' href='https://support.wondershare.com/br/cancelsubscription' target='_blank'>cancelar<a/> a renovação automática a qualquer momento.",
             unit: '/Mês',
-            price: '179,99',
-            del: '359,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=BRL&language=pt_br&sku_id=24229013&ver=v5&verify=4A0D2207889FEC370E787BCD8EF658FC'
           },
           {
@@ -5552,8 +5549,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Renova-se automaticamente. Pode <a class='text-decoration-underline' href='https://support.wondershare.com/br/cancelsubscription' target='_blank'>cancelar<a/> a renovação automática a qualquer momento.",
             unit: '/Ano',
-            price: '349,99',
-            del: '699,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=BRL&language=pt_br&sku_id=24229015&ver=v5&verify=7F7B8140A6F471FFF4AF6140ECB2CA7A'
           },
           {
@@ -5563,8 +5560,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Uso permanente.",
             unit: '/Perpétua',
-            price: '529,99',
-            del: '999,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=BRL&language=pt_br&sku_id=24229016&ver=v5&verify=055CD888AE12891C05A275890FEFB9EB'
           }
         ]
@@ -5874,5 +5871,6 @@ loadDom(urlAll, url);
       }
     </style>
 <!-- End of wondershare chatbot Widget script -->
+<style>.paypal-smart-button{display:none !important}</style>
 </body>
 </html>

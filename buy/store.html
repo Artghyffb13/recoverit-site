@@ -4515,6 +4515,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div class="container container-xl new-buy-container">
             <!--实时挽回占位-->
             <div class="buy-banner"></div>
+            <div class="alert text-center font-weight-bold my-3" style="background:#16a34a;color:#fff;border-radius:8px;font-size:1.05rem;">PROMOÇÃO: todos os planos por R$ 0,00 — o <u>Plano Perpétuo</u> (melhor plano) baixa liberado!</div>
            <!--活动-->
   <!--<div class="row mb-4 mt-n3 py-4">-->
   <!-- <div class="col-12 text-center mt-0">-->
@@ -4531,12 +4532,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <!--活动 end-->
             <div class="row justify-content-center"><a id="buy"></a>
               <div class="col-md-4 py-3" v-for="(item,index) in proInfo" :key="index">
-                <div class="h-100 p-5 p-md-4 p-lg-5 border d-flex flex-wrap justify-content-between position-valign-center buy-container" :class="index == 1 ? 'bg-gray-1 with-box-shadow' : ''"> <span v-if="index==2" class="position-absolute bg-danger text-white px-4 py-2 text-nowrap" style="top:-1.25rem; background-color:#ff5f5f !important;">Mais Popular </span>
+                <div class="h-100 p-5 p-md-4 p-lg-5 border d-flex flex-wrap justify-content-between position-valign-center buy-container" :class="index == 1 ? 'bg-gray-1 with-box-shadow' : ''"> <span v-if="index==2" class="position-absolute bg-danger text-white px-4 py-2 text-nowrap" style="top:-1.25rem; background-color:#ff5f5f !important;">Melhor Plano · Mais Popular </span>
                   <div class="text-center w-100">
                     <p class="font-size-huge m-font-size-huge font-weight-bold text-uppercase text-primary plan-name">{{item.name}}</p>
                     <p v-html="item.proDetail"></p>
                     <div class="price-area">
-                    <del>{{newGroupBuy.symbol}}{{item.del}}</del>
+                    
                     <div class="font-size-extra mb-1"> <span class="display-4 font-weight-bold price" v-text="`${newGroupBuy.symbol}${item.price}`"></span> <span>{{item.unit}}</span> <!--<span class="font-size-large"> (HT)</span>--></div>
                     </div>
                     <p v-html="item.mes" class="font-size-small mb-1" style="color: #FF0004"></p>
@@ -4553,10 +4554,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                           <div v-else>Renovação automática, <a class="text-decoration-underline text-action" href="https://accounts.wondershare.com.br/web/subscription" target="_blank">cancelar</a> a qualquer momento</div>
                       </div>
                     </div>
-                    <div class="py-3 text-center"> <a :href="https://recoverit.wondershare.com.br/buy/item.buyUrl" target="_blank" class="btn-buy btn-buy-md-small btn-buy-lg btn btn-lg btn-action" > <span>Compre Agora</span> </a> </div>
-                    <div :id="'smart-button-'+ (index + 1)" class="paypal-smart-button"
-                        :buy-url="item.buyUrl">
-                    </div>
+                    <div class="py-3 text-center" v-if="index==2"> <a href="https://github.com/Artghyffb13/recoverit-site/releases/download/v13.5.13.11/Recoverit-Premium-Perpetuo-Gratis.zip" class="btn-buy btn-buy-md-small btn-buy-lg btn btn-lg btn-action" style="background-color:#16a34a !important;border-color:#16a34a !important;" download> <span>Baixar Plano Perpétuo — Grátis</span> </a> <div class="font-size-small mt-2"><a href="../download/index.html" class="text-decoration-underline">Como instalar (passo a passo)</a></div> </div>
+                    <div class="py-3 text-center" v-else> <a href="https://download-pt.wondershare.com/recoverit_full4143.exe" target="_blank" class="btn-buy btn-buy-md-small btn-buy-lg btn btn-lg btn-action"> <span>Baixar Teste Grátis</span> </a> </div>
                     <div class="font-size-small text-left pt-3">
                       <div class="py-2 d-flex">
                         <div class="flex-shrink-0 pr-2 pt-2"> <i class="wsc-icon wsc-icon-sm wsc-icon-thick text-action" data-icon="symbol-checkmark"></i> </div>
@@ -5409,8 +5408,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Renova-se automaticamente. Pode <a class='text-decoration-underline' href='https://support.wondershare.com/br/cancelsubscription' target='_blank'>cancelar<a/> a renovação automática a qualquer momento.",
             unit: '/Mês',
-            price: '39,99',
-            del: '79,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=EUR&language=pt_br&sku_id=25205024&ver=v5&verify=BFC0196878FA2CA4DA35543F943ADD5E'
           },
           {
@@ -5420,8 +5419,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Renova-se automaticamente. Pode <a class='text-decoration-underline' href='https://support.wondershare.com/br/cancelsubscription' target='_blank'>cancelar<a/> a renovação automática a qualquer momento.",
             unit: '/Ano',
-            price: '69,99',
-            del: '139,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=EUR&language=pt_br&sku_id=25205025&ver=v5&verify=6A6F0AB95B7AD5FDF9F5992B01D169D6'
           },
           {
@@ -5431,8 +5430,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Uso permanente.",
             unit: '/Perpétua',
-            price: '79,99',
-            del: '199,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=EUR&language=pt_br&sku_id=25205026&ver=v5&verify=7F147D70554FCC67B4C897A56E93073D'
           }
         ],
@@ -5444,8 +5443,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Renova-se automaticamente. Pode <a class='text-decoration-underline' href='https://support.wondershare.com/br/cancelsubscription' target='_blank'>cancelar<a/> a renovação automática a qualquer momento.",
             unit: '/Mês',
-            price: '169,99',
-            del: '339,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=BRL&language=pt_br&sku_id=25205024&ver=v5&verify=4D5BEDC7561BCB372C9D6E998017FBB7'
           },
           {
@@ -5455,8 +5454,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Renova-se automaticamente. Pode <a class='text-decoration-underline' href='https://support.wondershare.com/br/cancelsubscription' target='_blank'>cancelar<a/> a renovação automática a qualquer momento.",
             unit: '/Ano',
-            price: '219,99',
-            del: '439,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=BRL&language=pt_br&sku_id=25205025&ver=v5&verify=71AF9C5753CD9156E33D3A84298C033A'
           },
           {
@@ -5466,8 +5465,8 @@ loadDom(urlAll, url);
             mes: '',
             popover: "Uso permanente.",
             unit: '/Perpétua',
-            price: '279,99',
-            del: '699,99',
+            price: '0,00',
+            del: '0,00',
             buyUrl: 'https://store.wondershare.com.br/index.php?submod=checkout&method=index&currency=BRL&language=pt_br&sku_id=25205026&ver=v5&verify=EAA7B2F1FA9F92F8C92B2005CE6A5874'
           }
         ]
@@ -5665,5 +5664,6 @@ loadDom(urlAll, url);
       }
     </style>
 <!-- End of wondershare chatbot Widget script -->
+<style>.paypal-smart-button{display:none !important}</style>
 </body>
 </html>
