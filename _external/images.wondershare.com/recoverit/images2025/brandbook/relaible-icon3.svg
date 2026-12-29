@@ -1,0 +1,20 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_4_641" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="72" height="73">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 0H72V72.0015H0V0ZM24 4.0003H68V48.0018H45.5L38 40.8484V34.0015H30.8214L24 27.4954V4.0003ZM30.8214 34.0015H3V69.0027H38V40.8484L30.8214 34.0015Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_4_641)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M27.3479 44.6533C12.6451 29.9502 4.59983 14.1573 9.37823 9.37875C14.1566 4.60024 29.9493 12.6457 44.6521 27.3488C59.3549 42.0519 67.4002 57.8449 62.6218 62.6234C57.8434 67.4019 42.0507 59.3564 27.3479 44.6533Z" stroke="#0084FF" stroke-width="3"/>
+</g>
+<ellipse cx="36" cy="36.001" rx="27" ry="27.0005" fill="url(#paint0_linear_4_641)"/>
+<path d="M19.2515 35.6445C16.1363 31.7579 13.5784 27.9679 11.693 24.5009C11.3338 23.8404 10.999 23.1916 10.6895 22.5562" stroke="#0086FF" stroke-width="3"/>
+<rect x="34" y="25.001" width="4" height="4.00079" fill="white"/>
+<rect x="34" y="43.0015" width="4" height="4.00079" fill="white"/>
+<path d="M40 32.501C40 30.568 38.2091 29.001 36 29.001C33.7909 29.001 32 30.568 32 32.501C32 34.434 33.7909 36.001 36 36.001C38.2091 36.001 40 37.568 40 39.501C40 41.434 38.2091 43.001 36 43.001C33.7909 43.001 32 41.434 32 39.501" stroke="white" stroke-width="4"/>
+<path d="M19.0225 29.0015V35.0264H13" stroke="#0086FF" stroke-width="3"/>
+<defs>
+<linearGradient id="paint0_linear_4_641" x1="36" y1="9.00049" x2="36" y2="63.0016" gradientUnits="userSpaceOnUse">
+<stop stop-color="#81C3FF"/>
+<stop offset="1" stop-color="#0085FF"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M40 68H70" stroke="#51D0FA" stroke-opacity="0.6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M40 72.0001C57.6731 72.0001 72 57.6732 72 40.0001C72 22.327 57.6731 8.00012 40 8.00012C22.3269 8.00012 8 22.327 8 40.0001C8 57.6732 22.3269 72.0001 40 72.0001ZM39.9995 50.0001C45.5224 50.0001 49.9995 45.5229 49.9995 40.0001C49.9995 34.4772 45.5224 30.0001 39.9995 30.0001C34.4767 30.0001 29.9995 34.4772 29.9995 40.0001C29.9995 45.5229 34.4767 50.0001 39.9995 50.0001Z" fill="url(#paint0_linear_3946_34473)"/>
+<circle cx="40" cy="40" r="12" stroke="url(#paint1_linear_3946_34473)" stroke-width="4"/>
+<defs>
+<linearGradient id="paint0_linear_3946_34473" x1="10.6667" y1="14.8573" x2="67.9398" y2="51.9787" gradientUnits="userSpaceOnUse">
+<stop stop-color="#03A6EF"/>
+<stop offset="1" stop-color="#3DCFFF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_3946_34473" x1="31.4286" y1="31.4286" x2="47.1429" y2="52.1429" gradientUnits="userSpaceOnUse">
+<stop stop-color="#079BEF"/>
+<stop offset="1" stop-color="#16B5F4"/>
+</linearGradient>
+</defs>
+</svg>

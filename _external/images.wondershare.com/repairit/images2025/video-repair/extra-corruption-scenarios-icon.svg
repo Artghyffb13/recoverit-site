@@ -1,0 +1,21 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 6C33.9411 6 42 14.0589 42 24C42 25.0097 41.916 25.9998 41.7557 26.9641C41.6418 27.6489 40.8521 27.9531 40.2167 27.6736C39.2324 27.2405 38.1444 27 37 27C32.5817 27 29 30.5817 29 35C29 36.6203 29.4826 38.1272 30.311 39.3867C30.692 39.9659 30.5233 40.7937 29.868 41.0198C28.0287 41.6544 26.0549 42 24 42C14.0589 42 6 33.9411 6 24C6 14.0589 14.0589 6 24 6Z" fill="#D9D9D9"/>
+<path d="M24 6C33.9411 6 42 14.0589 42 24C42 25.0097 41.916 25.9998 41.7557 26.9641C41.6418 27.6489 40.8521 27.9531 40.2167 27.6736C39.2324 27.2405 38.1444 27 37 27C32.5817 27 29 30.5817 29 35C29 36.6203 29.4826 38.1272 30.311 39.3867C30.692 39.9659 30.5233 40.7937 29.868 41.0198C28.0287 41.6544 26.0549 42 24 42C14.0589 42 6 33.9411 6 24C6 14.0589 14.0589 6 24 6Z" fill="url(#paint0_linear_0_5955)"/>
+<circle cx="37" cy="35" r="7" fill="#D9D9D9"/>
+<circle cx="37" cy="35" r="7" fill="url(#paint1_linear_0_5955)"/>
+<circle cx="24" cy="24" r="2" fill="white"/>
+<circle cx="31" cy="24" r="2" fill="white"/>
+<circle cx="17" cy="24" r="2" fill="white"/>
+<path d="M35 33L39 37" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M39 33L35 37" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+<defs>
+<linearGradient id="paint0_linear_0_5955" x1="6" y1="21.1875" x2="40.9194" y2="28.8349" gradientUnits="userSpaceOnUse">
+<stop stop-color="#778BB3"/>
+<stop offset="1" stop-color="#97AEB8"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_5955" x1="30.4205" y1="32.784" x2="42.6934" y2="36.3452" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1262FF"/>
+<stop offset="1" stop-color="#40C6FF"/>
+</linearGradient>
+</defs>
+</svg>

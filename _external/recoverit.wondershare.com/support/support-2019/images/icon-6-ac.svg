@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="21px" height="22px" viewBox="0 0 21 22" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 55.2 (78181) - https://sketchapp.com -->
+    <title>icon 白6</title>
+    <desc>Created with Sketch.</desc>
+    <g id="页面1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon-白6" transform="translate(-6.000000, -6.000000)">
+            <rect id="矩形" x="0" y="0" width="33" height="33"></rect>
+            <path d="M9,7 L24,7 C25.1045695,7 26,7.8954305 26,9 L26,25 C26,26.1045695 25.1045695,27 24,27 L9,27 C7.8954305,27 7,26.1045695 7,25 L7,9 C7,7.8954305 7.8954305,7 9,7 Z" id="Rectangle-10-Copy" stroke="#FFFFFF" stroke-width="2"></path>
+            <polygon id="E" fill="#FFFFFF" fill-rule="nonzero" points="12.984375 23 12.984375 11.625 20.1640625 11.625 20.1640625 13.328125 14.96875 13.328125 14.96875 16.3671875 19.8828125 16.3671875 19.8828125 18.078125 14.9921875 18.078125 14.9921875 21.296875 20.390625 21.296875 20.390625 23"></polygon>
+        </g>
+    </g>
+</svg>

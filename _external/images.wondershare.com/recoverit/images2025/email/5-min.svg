@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M53.5943 19.3949C49.2569 11.9804 41.2101 7 32 7C18.1929 7 7 18.1929 7 32C7 45.8071 18.1929 57 32 57C45.8071 57 57 45.8071 57 32" fill="#7DDAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M53.5943 19.3949C49.2569 11.9804 41.2101 7 32 7C18.1929 7 7 18.1929 7 32C7 45.8071 18.1929 57 32 57C45.8071 57 57 45.8071 57 32" fill="url(#paint0_linear_3_35)"/>
+<path d="M53.5943 19.3949C49.2569 11.9804 41.2101 7 32 7C18.1929 7 7 18.1929 7 32C7 45.8071 18.1929 57 32 57C45.8071 57 57 45.8071 57 32C56.7181 26.5808 56.0195 23.8038 53.5943 19.3949Z" stroke="#2F91EA" stroke-width="2.58672"/>
+<path opacity="0.5" d="M32 33V7.5L38 8L44 11L32 33Z" fill="white"/>
+<path d="M32 9.58618V14.7586" stroke="#2F91EA" stroke-width="2.58672"/>
+<path d="M32 49.2414V54.4138" stroke="#2F91EA" stroke-width="2.58672"/>
+<path d="M14.7586 32H9.58618" stroke="#2F91EA" stroke-width="2.58672"/>
+<path d="M54.4137 32H49.2413" stroke="#2F91EA" stroke-width="2.58672"/>
+<path d="M32 25V33L38 22" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M53.5943 19.3949C49.2569 11.9804 41.2101 7 32 7C18.1929 7 7 18.1929 7 32C7 45.8071 18.1929 57 32 57C45.8071 57 57 45.8071 57 32" stroke="#2F91EA" stroke-width="2.58672"/>
+<defs>
+<linearGradient id="paint0_linear_3_35" x1="57" y1="19.074" x2="6.81764" y2="19.4329" gradientUnits="userSpaceOnUse">
+<stop stop-color="#81C3FF"/>
+<stop offset="1" stop-color="#59B0FF"/>
+</linearGradient>
+</defs>
+</svg>

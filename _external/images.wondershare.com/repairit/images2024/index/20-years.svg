@@ -1,0 +1,40 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="72" cy="70" r="16" fill="url(#paint0_linear_71_2691)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11.3079 23.5521C10 26.1191 10 29.4794 10 36.2V59.8C10 66.5206 10 69.8809 11.3079 72.4479C12.4584 74.7058 14.2942 76.5416 16.5521 77.6921C19.1191 79 22.4794 79 29.2 79H51.5347C52.4044 79 52.8393 79 53.0866 78.8407C53.3183 78.6915 53.4532 78.5014 53.5175 78.2334C53.5862 77.9473 53.4301 77.5013 53.1178 76.6092C52.3937 74.5403 52 72.3161 52 70C52 58.9543 60.9543 50 72 50C76.0827 50 79.8796 51.2233 83.0443 53.3233C84.1657 54.0675 84.7264 54.4396 85.0611 54.4191C85.3792 54.3997 85.6058 54.2781 85.7979 54.0238C86 53.7563 86 53.1402 86 51.908V36.2C86 29.4794 86 26.1191 84.6921 23.5521C83.5416 21.2942 81.7058 19.4584 79.4479 18.3079C76.881 17 73.5206 17 66.8 17L29.2 17C22.4794 17 19.1191 17 16.5521 18.3079C14.2942 19.4584 12.4584 21.2942 11.3079 23.5521Z" fill="url(#paint1_linear_71_2691)"/>
+<g filter="url(#filter0_d_71_2691)">
+<path d="M70.6933 62.3184C71.267 61.3004 72.733 61.3004 73.3067 62.3184L74.8369 65.0332C75.051 65.413 75.4197 65.6809 75.847 65.7671L78.9019 66.3835C80.0473 66.6146 80.5003 68.0088 79.7095 68.869L77.6003 71.1633C77.3053 71.4842 77.1645 71.9176 77.2145 72.3507L77.5723 75.4465C77.7065 76.6073 76.5205 77.469 75.458 76.9827L72.6242 75.6857C72.2279 75.5043 71.7721 75.5043 71.3758 75.6857L68.542 76.9826C67.4795 77.4689 66.2935 76.6073 66.4277 75.4465L66.7855 72.3507C66.8355 71.9176 66.6947 71.4842 66.3997 71.1633L64.2905 68.869C63.4997 68.0088 63.9527 66.6146 65.0981 66.3835L68.153 65.7671C68.5803 65.6809 68.949 65.413 69.1631 65.0332L70.6933 62.3184Z" fill="white"/>
+</g>
+<g filter="url(#filter1_d_71_2691)">
+<path d="M57 39C57 42.2296 55.2989 45.062 52.7437 46.6498C54.9614 47.2729 56.9923 48.3218 58.7357 49.6992C59.2516 50.1067 59.1799 50.8901 58.645 51.2723C54.0567 54.5502 50.7235 59.4723 49.5063 65.178C49.4062 65.6474 49.0012 65.9958 48.5213 65.9985C39.8511 66.0476 31 64.8716 31 62.4706C31 54.9693 36.1759 48.6392 43.2563 46.6498C40.7011 45.062 39 42.2296 39 39C39 34.0294 43.0294 30 48 30C52.9706 30 57 34.0294 57 39Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d_71_2691" x="62.8936" y="60.0547" width="23.2129" height="22.5664" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="2.5" dy="2"/>
+<feGaussianBlur stdDeviation="1.75"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.392253 0 0 0 0 0.980632 0 0 0 0.4 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_71_2691"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_71_2691" result="shape"/>
+</filter>
+<filter id="filter1_d_71_2691" x="30" y="28.5" width="35.0868" height="43" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="2.5" dy="2"/>
+<feGaussianBlur stdDeviation="1.75"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.392253 0 0 0 0 0.980632 0 0 0 0.4 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_71_2691"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_71_2691" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_71_2691" x1="72" y1="54" x2="72" y2="86" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1DA1FD"/>
+<stop offset="1" stop-color="#0E7EFA"/>
+</linearGradient>
+<linearGradient id="paint1_linear_71_2691" x1="10.4026" y1="38.2455" x2="76.9904" y2="63.3285" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1262FF"/>
+<stop offset="1" stop-color="#40C6FF"/>
+</linearGradient>
+</defs>
+</svg>

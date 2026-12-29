@@ -1,0 +1,17 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M61.0494 21.3752C56.018 12.7761 46.6837 7 36 7C19.9837 7 7 19.9812 7 35.9943C7 52.0073 19.9837 64.9885 36 64.9885C52.0163 64.9885 65 52.0073 65 35.9943" fill="#7DDAFF"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M61.0494 21.3752C56.018 12.7761 46.6837 7 36 7C19.9837 7 7 19.9812 7 35.9943C7 52.0073 19.9837 64.9885 36 64.9885C52.0163 64.9885 65 52.0073 65 35.9943" fill="url(#paint0_linear_4_630)"/>
+<path d="M61.0494 21.3752C56.018 12.7761 46.6837 7 36 7C19.9837 7 7 19.9812 7 35.9943C7 52.0073 19.9837 64.9885 36 64.9885C52.0163 64.9885 65 52.0073 65 35.9943C64.673 29.7092 63.8627 26.4886 61.0494 21.3752Z" stroke="#0084FF" stroke-width="3"/>
+<path d="M36 9.99951V15.9983" stroke="#0084FF" stroke-width="3"/>
+<path d="M36 55.9902V61.989" stroke="#0084FF" stroke-width="3"/>
+<path d="M16 35.9941H10" stroke="#0084FF" stroke-width="3"/>
+<path d="M62 35.9941H56" stroke="#0084FF" stroke-width="3"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M42.0002 33.9944H39.9756V27.9956H35.9756V37.9936H42.0002V43.9924H46.0002V27.9956H42.0002V33.9944ZM42.0002 33.9944V37.9936H42.001V33.9944H42.0002Z" fill="white"/>
+<path d="M30.0002 31.9533H24.0002V27.9541H34.0002V38.0142H27.9756V39.9931H34.0002V43.9923H23.9756L23.9756 34.015H30.0002V31.9533Z" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_4_630" x1="65" y1="21.003" x2="6.78846" y2="21.4195" gradientUnits="userSpaceOnUse">
+<stop stop-color="#81C3FF"/>
+<stop offset="1" stop-color="#59B0FF"/>
+</linearGradient>
+</defs>
+</svg>

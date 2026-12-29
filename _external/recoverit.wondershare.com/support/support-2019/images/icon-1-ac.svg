@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="26px" height="26px" viewBox="0 0 26 26" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 55.2 (78181) - https://sketchapp.com -->
+    <title>icon 白1</title>
+    <desc>Created with Sketch.</desc>
+    <g id="页面1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon-白1" transform="translate(-4.000000, -4.000000)">
+            <rect id="矩形" x="0" y="0" width="33" height="33"></rect>
+            <polygon id="Polygon-2" fill="#FFFFFF" points="19.7692308 19.7692308 25.3076923 25.3076923 14.2307692 25.3076923"></polygon>
+            <circle id="Oval" fill="#FFFFFF" cx="23.9230769" cy="17.4615385" r="1.38461538"></circle>
+            <path d="M12.5384615,10.5384615 L27,10.5384615 C28.1045695,10.5384615 29,11.433892 29,12.5384615 L29,27 C29,28.1045695 28.1045695,29 27,29 L12.5384615,29 C11.433892,29 10.5384615,28.1045695 10.5384615,27 L10.5384615,12.5384615 C10.5384615,11.433892 11.433892,10.5384615 12.5384615,10.5384615 Z" id="Rectangle-10-Copy" stroke="#FFFFFF" stroke-width="2"></path>
+            <path d="M10.3964497,22.5384615 L7,22.5384615 C5.8954305,22.5384615 5,21.643031 5,20.5384615 L5,7 C5,5.8954305 5.8954305,5 7,5 L20.5384615,5 C21.643031,5 22.5384615,5.8954305 22.5384615,7 L22.5384615,10.3964497" id="Rectangle-10-Copy-2" stroke="#FFFFFF" stroke-width="2"></path>
+        </g>
+    </g>
+</svg>

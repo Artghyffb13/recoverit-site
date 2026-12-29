@@ -1,0 +1,22 @@
+.paypal-smart-button {
+  width: 200px;
+  margin: 20px auto 0;
+  display: inline-block;
+  cursor: pointer;
+}
+
+@media (max-width: 769px) {
+  .paypal-smart-button {
+    width: 240px;
+  }
+}
+
+.row.justify-content-center .h-100 {
+  justify-content: unset!important;
+}
+
+@media (min-width: 769px) {
+  .btn-annual-bundle {
+    padding-top: 0.5rem!important;
+  }
+}

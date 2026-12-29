@@ -1,0 +1,17 @@
+<svg width="1920" height="208" viewBox="0 0 1920 208" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.8" filter="url(#filter0_f_0_9108)">
+<path d="M933.896 -13.2984C1501.53 4.69155 1943.91 -54.0516 1943.91 14.9399C1943.75 24.5833 1943.91 78.9134 1943.91 143.13C1714.5 63.1304 1235.5 3.94838 972 3.94838C742 3.94838 311.5 34.6322 -82.335 143.13C-82.3349 119.949 -84.0113 7.09194 -83.8522 -2.55142C-82.3351 -94.4978 366.258 -31.2884 933.896 -13.2984Z" fill="url(#paint0_linear_0_9108)"/>
+</g>
+<defs>
+<filter id="filter0_f_0_9108" x="-147.863" y="-115.236" width="2155.77" height="322.367" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="32" result="effect1_foregroundBlur_0_9108"/>
+</filter>
+<linearGradient id="paint0_linear_0_9108" x1="-16.4998" y1="47.9486" x2="1996.48" y2="15.5359" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0E8CFF"/>
+<stop offset="0.60233" stop-color="#0061FF"/>
+<stop offset="1" stop-color="#7C2CFF" stop-opacity="0.24"/>
+</linearGradient>
+</defs>
+</svg>

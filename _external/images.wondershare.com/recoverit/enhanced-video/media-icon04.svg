@@ -1,0 +1,28 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect opacity="0.05" width="120" height="120" rx="30.6122" fill="#00B0F5"/>
+<rect opacity="0.1" x="12.2461" y="12.2449" width="95.5102" height="95.5102" rx="20" fill="#00B0F5"/>
+<rect x="76.418" y="61.9457" width="7.23642" height="6.03035" rx="1.20607" fill="#075FDD"/>
+<path d="M57.1211 39.6334V36.6182C57.1211 34.6199 58.741 33 60.7393 33H76.4182C78.4165 33 80.0364 34.6199 80.0364 36.6182V53.5032" stroke="#2F85FF" stroke-width="3.01518"/>
+<rect x="33" y="37.8243" width="37.5222" height="48.2428" rx="3.08801" fill="url(#paint0_linear_3944_33150)"/>
+<rect x="72.8008" y="53.5033" width="14.4728" height="10.8546" rx="3.61821" fill="#2F85FF"/>
+<rect x="35.6816" y="40.5043" width="32.1619" height="42.8825" rx="1.34008" fill="url(#paint1_linear_3944_33150)"/>
+<rect x="35.6816" y="40.5043" width="32.1619" height="42.8825" rx="1.34008" fill="url(#paint2_linear_3944_33150)"/>
+<rect x="51.7617" y="64.6259" width="12.0607" height="2.68016" rx="1.34008" fill="#90E0FF"/>
+<rect x="55.7812" y="69.9863" width="8.04047" height="2.68016" rx="1.34008" fill="#90E0FF"/>
+<rect x="53.1016" y="75.3468" width="10.7206" height="2.68016" rx="1.34008" fill="#90E0FF"/>
+<rect x="39.6992" y="45.8647" width="16.0809" height="4.02023" rx="2.01012" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_3944_33150" x1="52.2971" y1="92.0975" x2="77.9464" y2="79.4184" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00B0F5"/>
+<stop offset="1" stop-color="#B0E9FF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_3944_33150" x1="35.0619" y1="85.1402" x2="61.4888" y2="88.9659" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00B0F5"/>
+<stop offset="0.769144" stop-color="#65D3FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_3944_33150" x1="41.5213" y1="40.5043" x2="73.6543" y2="68.2175" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0087FF"/>
+<stop offset="1" stop-color="#6AD6FF"/>
+</linearGradient>
+</defs>
+</svg>

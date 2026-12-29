@@ -1,0 +1,11 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="28" y="42" width="12" height="4" rx="2" transform="rotate(90 28 42)" fill="#345F80"/>
+<rect x="28" y="10" width="12" height="4" rx="2" transform="rotate(90 28 10)" fill="#345F80"/>
+<rect x="40" y="42" width="12" height="4" rx="2" transform="rotate(90 40 42)" fill="#345F80"/>
+<rect x="40" y="10" width="12" height="4" rx="2" transform="rotate(90 40 10)" fill="#345F80"/>
+<rect x="22" y="28" width="12" height="4" rx="2" transform="rotate(-180 22 28)" fill="#345F80"/>
+<rect x="54" y="28" width="12" height="4" rx="2" transform="rotate(-180 54 28)" fill="#345F80"/>
+<rect x="22" y="40" width="12" height="4" rx="2" transform="rotate(-180 22 40)" fill="#345F80"/>
+<rect x="54" y="40" width="12" height="4" rx="2" transform="rotate(-180 54 40)" fill="#345F80"/>
+<path d="M42 16C45.3137 16 48 18.6863 48 22V42C48 45.3137 45.3137 48 42 48H22C18.6863 48 16 45.3137 16 42V22C16 18.6863 18.6863 16 22 16H42ZM29.667 26.667C28.0101 26.667 26.667 28.0101 26.667 29.667V34.333C26.667 35.9899 28.0101 37.333 29.667 37.333H34.333C35.9899 37.333 37.333 35.9899 37.333 34.333V29.667C37.333 28.0101 35.9899 26.667 34.333 26.667H29.667Z" fill="#A5C5DC"/>
+</svg>

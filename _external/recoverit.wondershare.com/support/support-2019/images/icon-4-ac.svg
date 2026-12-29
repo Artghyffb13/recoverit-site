@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="22px" height="24px" viewBox="0 0 22 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 55.2 (78181) - https://sketchapp.com -->
+    <title>Office 白</title>
+    <desc>Created with Sketch.</desc>
+    <g id="-" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Office-白" transform="translate(-5.000000, -5.000000)">
+            <rect id="矩形" x="0" y="0" width="33" height="33"></rect>
+            <polyline id="Path-2" stroke="#FFFFFF" stroke-width="2" points="20 6 20 12 26 12"></polyline>
+            <path d="M12,6 L21.3846154,6 L26,10.5 L26,23 C26,23.5522847 25.5522847,24 25,24 L12,24 C11.4477153,24 11,23.5522847 11,23 L11,7 C11,6.44771525 11.4477153,6 12,6 Z" id="Rectangle-10-Copy" stroke="#FFFFFF" stroke-width="2"></path>
+            <path d="M20,23.2777778 L20,27 C20,27.5522847 19.5522847,28 19,28 L7,28 C6.44771525,28 6,27.5522847 6,27 L6,12 C6,11.4477153 6.44771525,11 7,11 L11.8333333,11" id="Rectangle-10-Copy-2" stroke="#FFFFFF" stroke-width="2"></path>
+            <rect id="Rectangle-8" fill="#FFFFFF" transform="translate(19.000000, 19.500000) scale(1, -1) translate(-19.000000, -19.500000) " x="16" y="18" width="6" height="3"></rect>
+        </g>
+    </g>
+</svg>

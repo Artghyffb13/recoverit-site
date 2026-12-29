@@ -1,0 +1,29 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="wsc-svg-logo-repairit-for-email-square">
+<rect width="120" height="120" rx="27.375" fill="#283249"/>
+<path d="M30.6422 39.1314C36.4798 27.3323 48.6405 19.2187 62.6962 19.2187C82.4356 19.2187 98.4374 35.2206 98.4374 54.9599C98.4374 74.6992 82.4356 90.7011 62.6962 90.7011H54.6455V68.0359H62.6962C69.9179 68.0359 75.7723 62.1816 75.7723 54.9599C75.7723 47.7382 69.9179 41.8838 62.6962 41.8838C55.4745 41.8838 49.6202 47.7382 49.6202 54.9599V56.0849C49.6202 56.8006 49.9135 57.4851 50.4318 57.9787L55.0458 62.373H25.3123V34.0553L30.6422 39.1314Z" fill="url(#repairit-for-email-square-paint0_linear_8_44402)"/>
+<path d="M30.6422 39.1314C36.4798 27.3323 48.6405 19.2187 62.6962 19.2187V41.8839C55.4745 41.8839 49.6202 47.7382 49.6202 54.9599V56.0849C49.6202 56.8006 49.9135 57.4851 50.4318 57.9787L55.0458 62.373H25.3123V34.0553L30.6422 39.1314Z" fill="url(#repairit-for-email-square-paint1_linear_8_44402)"/>
+<path d="M25.3123 68.5003C25.3123 67.4233 26.1853 66.5502 27.2623 66.5502H72.4386C73.5156 66.5502 74.3886 67.4233 74.3886 68.5003V99.3756C74.3886 100.453 73.5156 101.326 72.4386 101.326H27.2623C26.1853 101.326 25.3123 100.453 25.3123 99.3756V68.5003Z" fill="url(#repairit-for-email-square-paint2_linear_8_44402)"/>
+<g style="mix-blend-mode:multiply" opacity="0.4">
+<path d="M26.9374 66.5502H72.7629L49.3743 93.2005L26.9374 66.5502Z" fill="url(#repairit-for-email-square-paint3_linear_8_44402)"/>
+</g>
+<path d="M26.9374 66.5502H72.7629L49.3743 88.9755L26.9374 66.5502Z" fill="white"/>
+<defs>
+<linearGradient id="repairit-for-email-square-paint0_linear_8_44402" x1="68.2361" y1="41.9015" x2="68.2463" y2="86.6797" gradientUnits="userSpaceOnUse">
+<stop stop-color="#29BDFE"/>
+<stop offset="0.616277" stop-color="#0D7DFA"/>
+<stop offset="0.991727" stop-color="#0566E8"/>
+</linearGradient>
+<linearGradient id="repairit-for-email-square-paint1_linear_8_44402" x1="41.7844" y1="41.9166" x2="41.8369" y2="59.4536" gradientUnits="userSpaceOnUse">
+<stop stop-color="#29BDFE"/>
+<stop offset="1" stop-color="#3CE9FF"/>
+</linearGradient>
+<linearGradient id="repairit-for-email-square-paint2_linear_8_44402" x1="51.4755" y1="66.5502" x2="51.4755" y2="104.251" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2FC1FF"/>
+<stop offset="1" stop-color="#045BEC"/>
+</linearGradient>
+<linearGradient id="repairit-for-email-square-paint3_linear_8_44402" x1="50.8593" y1="72.6564" x2="53.1905" y2="97.1331" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0847C0"/>
+<stop offset="1" stop-color="#0668E9" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

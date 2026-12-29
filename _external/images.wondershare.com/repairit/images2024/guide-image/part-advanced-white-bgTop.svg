@@ -1,0 +1,20 @@
+<svg width="1920" height="656" viewBox="0 0 1920 656" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_19_5530)">
+<ellipse cx="969" cy="-175" rx="1167" ry="431" fill="#ADF0FF"/>
+</g>
+<g filter="url(#filter1_f_19_5530)">
+<ellipse cx="960" cy="-355" rx="800" ry="431" fill="#6FBAFF"/>
+</g>
+<defs>
+<filter id="filter0_f_19_5530" x="-598" y="-1006" width="3134" height="1662" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="200" result="effect1_foregroundBlur_19_5530"/>
+</filter>
+<filter id="filter1_f_19_5530" x="-140" y="-1086" width="2200" height="1462" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="150" result="effect1_foregroundBlur_19_5530"/>
+</filter>
+</defs>
+</svg>

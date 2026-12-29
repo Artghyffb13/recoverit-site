@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="22px" height="22px" viewBox="0 0 22 22" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 55.2 (78181) - https://sketchapp.com -->
+    <title>document (白</title>
+    <desc>Created with Sketch.</desc>
+    <g id="-" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="document-(白" transform="translate(-5.000000, -5.000000)">
+            <rect id="矩形" x="0" y="0" width="33" height="33"></rect>
+            <path d="M17,16 L23,16 L23,14.5714286 L17,14.5714286 L17,16 Z M17,12.4285714 L23,12.4285714 L23,11 L17,11 L17,12.4285714 Z" id="形状" fill="#FFFFFF" fill-rule="nonzero"></path>
+            <path d="M7.13207547,16 L10.9056604,16 L10.9056604,26 L7.13207547,26 C6.50684745,26 6,25.5025386 6,24.8888889 L6,17.1111111 C6,16.4974614 6.50684745,16 7.13207547,16 Z M12.0377358,6 L24.8679245,6 C25.4931525,6 26,6.49746139 26,7.11111111 L26,24.8888889 C26,25.5025386 25.4931525,26 24.8679245,26 L10.9056604,26 L10.9056604,7.11111111 C10.9056604,6.49746139 11.4125078,6 12.0377358,6 Z" id="形状" stroke="#FFFFFF" stroke-width="2"></path>
+        </g>
+    </g>
+</svg>

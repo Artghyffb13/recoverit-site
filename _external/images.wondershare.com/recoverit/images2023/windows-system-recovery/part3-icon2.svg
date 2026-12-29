@@ -1,0 +1,23 @@
+<svg width="96" height="97" viewBox="0 0 96 97" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="1.26855" width="95" height="95" rx="7.5" fill="#DAF4FE" stroke="#AFDEFE"/>
+<rect opacity="0.1" x="0.5" y="1.26855" width="95" height="95" rx="7.5" stroke="#00A3FF"/>
+<path d="M44.321 34.962L39.5765 29.5946C39.1283 29.0736 38.4485 28.7686 37.7498 28.7686H19.4708C18.1099 28.7686 17 29.8639 17 31.2278V68.3093C17 69.6739 18.0924 70.7686 19.4526 70.7686H69.5467C70.9076 70.7686 72 69.6732 72 68.3093V38.2656C72 36.901 70.9076 35.8063 69.5467 35.8063H46.1645C45.4665 35.8056 44.786 35.5006 44.321 34.962Z" fill="url(#paint0_linear_7_17987)"/>
+<path d="M56.1502 49.2783L40.9998 60.3503L54.4929 54.6426L58.0442 58.949L80.8978 48.2064L81.169 40.0862L58.1839 54.7658L56.1502 49.2783Z" fill="#DAF4FE"/>
+<path d="M42.6006 29.3508C42.382 29.1388 42.532 28.7686 42.8364 28.7686H68.1528C68.6207 28.7686 69 29.1479 69 29.6158V32.8698C69 33.3377 68.6207 33.717 68.1528 33.717H47.3789C47.2028 33.717 47.0336 33.6485 46.9071 33.5259L42.6006 29.3508Z" fill="url(#paint1_linear_7_17987)"/>
+<path d="M42.6006 29.3508C42.382 29.1388 42.532 28.7686 42.8364 28.7686H68.1528C68.6207 28.7686 69 29.1479 69 29.6158V32.8698C69 33.3377 68.6207 33.717 68.1528 33.717H47.3789C47.2028 33.717 47.0336 33.6485 46.9071 33.5259L42.6006 29.3508Z" fill="url(#paint2_linear_7_17987)"/>
+<defs>
+<linearGradient id="paint0_linear_7_17987" x1="17" y1="27.8686" x2="23.0786" y2="76.9574" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0157FF"/>
+<stop offset="0.5" stop-color="#00B0F5"/>
+<stop offset="1" stop-color="#94E1FF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_7_17987" x1="42" y1="28.9117" x2="42.2116" y2="35.3924" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0187FF"/>
+<stop offset="1" stop-color="#65D3FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_7_17987" x1="42" y1="28.8923" x2="42.1532" y2="34.4935" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0157FF"/>
+<stop offset="1" stop-color="#2CC3FF"/>
+</linearGradient>
+</defs>
+</svg>
